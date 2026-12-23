@@ -1,0 +1,72 @@
+[
+  {
+    "id": "cgst_17_5_a",
+    "section": "CGST Act, 2017 - Section 17(5)(a) & (ab)",
+    "title": "Motor Vehicles, Vessels, Aircraft and Related Servicing/Insurance",
+    "hsn_sac_hints": ["8703", "998714", "997134"],
+    "keywords": ["motor vehicle", "passenger car", "sedan", "suv", "car repair", "vehicle maintenance", "auto insurance", "seating capacity 13"],
+    "rule_text": "Input tax credit is NOT available for motor vehicles for transportation of persons having approved seating capacity of not more than thirteen persons (including the driver), except when used for further supply, transportation of passengers, or imparting training. Under clause (ab), ITC is also blocked on services of general insurance, servicing, repair and maintenance relating to such motor vehicles, vessels, or aircraft.",
+    "exception_note": "Allowed only if used for taxable outward supply of vehicles, passenger transport, driving training, or by a vehicle manufacturer/insurer.",
+    "citation": "Section 17(5)(a) & 17(5)(ab), Central Goods and Services Tax (CGST) Act, 2017"
+  },
+  {
+    "id": "cgst_17_5_b_i",
+    "section": "CGST Act, 2017 - Section 17(5)(b)(i)",
+    "title": "Food, Beverages, Outdoor Catering, Health and Beauty Services",
+    "hsn_sac_hints": ["996331", "996332", "996333", "999311", "999722"],
+    "keywords": ["food", "beverages", "catering", "outdoor catering", "restaurant", "lunch", "dinner", "team meal", "snacks", "beauty", "health services"],
+    "rule_text": "Input tax credit is blocked in respect of food and beverages, outdoor catering, beauty treatment, health services, cosmetic and plastic surgery, leasing/renting or hiring of motor vehicles, life insurance, and health insurance.",
+    "exception_note": "Allowed only where an inward supply is used for making an outward taxable supply of the same category, or where it is obligatory for an employer to provide to employees under any law for the time being in force.",
+    "citation": "Section 17(5)(b)(i), Central Goods and Services Tax (CGST) Act, 2017"
+  },
+  {
+    "id": "cgst_17_5_b_ii",
+    "section": "CGST Act, 2017 - Section 17(5)(b)(ii)",
+    "title": "Membership of a Club, Health and Fitness Centre",
+    "hsn_sac_hints": ["999651", "999723"],
+    "keywords": ["club membership", "gym", "fitness centre", "health club", "golf club", "recreation"],
+    "rule_text": "Input tax credit is NOT available in respect of membership of a club, health and fitness centre.",
+    "exception_note": "Allowed only if obligatory for an employer to provide to employees under any law for the time being in force.",
+    "citation": "Section 17(5)(b)(ii), Central Goods and Services Tax (CGST) Act, 2017"
+  },
+  {
+    "id": "cgst_17_5_b_iii",
+    "section": "CGST Act, 2017 - Section 17(5)(b)(iii)",
+    "title": "Employee Travel Benefits on Vacation",
+    "hsn_sac_hints": ["9964", "998551"],
+    "keywords": ["travel benefits", "leave travel", "ltc", "vacation", "holiday package", "home travel concession"],
+    "rule_text": "Input tax credit is blocked on travel benefits extended to employees on vacation such as leave or home travel concession.",
+    "exception_note": "Allowed only when obligatory under any law; business travel (non-vacation) remains eligible.",
+    "citation": "Section 17(5)(b)(iii), Central Goods and Services Tax (CGST) Act, 2017"
+  },
+  {
+    "id": "cgst_17_5_c_d",
+    "section": "CGST Act, 2017 - Section 17(5)(c) & (d)",
+    "title": "Works Contract Services and Construction of Immovable Property",
+    "hsn_sac_hints": ["9954", "995411", "995421"],
+    "keywords": ["works contract", "construction", "immovable property", "civil work", "building renovation", "office interior"],
+    "rule_text": "ITC is blocked for works contract services when supplied for construction of an immovable property (other than plant and machinery) except where it is an input service for further supply of works contract service. Clause (d) similarly blocks goods or services received for construction of an immovable property on own account, even if used in the course or furtherance of business.",
+    "exception_note": "Plant and machinery (excluding land, building, civil structures) and repairs/maintenance not capitalized may remain eligible.",
+    "citation": "Section 17(5)(c) & 17(5)(d), Central Goods and Services Tax (CGST) Act, 2017"
+  },
+  {
+    "id": "cgst_17_5_g_h",
+    "section": "CGST Act, 2017 - Section 17(5)(g) & (h)",
+    "title": "Personal Consumption, Gifts, Free Samples, Lost or Written-Off Goods",
+    "hsn_sac_hints": [],
+    "keywords": ["personal consumption", "gift", "free sample", "lost", "stolen", "destroyed", "written off", "promotional gift"],
+    "rule_text": "ITC is blocked on goods or services used for personal consumption under Section 17(5)(g). Under Section 17(5)(h), ITC is blocked on goods lost, stolen, destroyed, written off or disposed of by way of gift or free samples.",
+    "exception_note": "No ITC reversal exemption for free gifts or write-offs.",
+    "citation": "Section 17(5)(g) & 17(5)(h), Central Goods and Services Tax (CGST) Act, 2017"
+  },
+  {
+    "id": "cgst_16_2_aa_b",
+    "section": "CGST Act, 2017 - Section 16(2)(aa) & 16(2)(b)",
+    "title": "GSTR-2B Reflection and Actual Receipt of Goods/Services",
+    "hsn_sac_hints": [],
+    "keywords": ["gstr-2b", "gstr2b", "not in 2b", "missing invoice", "goods receipt", "grn", "shortage", "quantity mismatch", "duplicate"],
+    "rule_text": "Under Section 16(2)(aa), a registered person cannot avail ITC unless the invoice/debit note details are furnished by the supplier in GSTR-1 and communicated to the recipient in GSTR-2B. Under Section 16(2)(b), ITC is admissible only to the extent goods or services have actually been received (evidenced by GRN).",
+    "exception_note": "Short-received quantities or invoices absent from GSTR-2B must be held back until supplier files GSTR-1 or issues a credit note.",
+    "citation": "Section 16(2)(aa) & 16(2)(b), Central Goods and Services Tax (CGST) Act, 2017"
+  }
+]
