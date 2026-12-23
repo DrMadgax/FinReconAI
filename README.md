@@ -1,51 +1,45 @@
 # FinRecon AI
 
-**An agentic Indian GST 3-way match & ITC reconciliation copilot that pairs deterministic `Decimal` math with hybrid Section 17(5) RAG and Gemini-drafted vendor follow-ups.**
+An agentic Indian GST 3-way match & ITC reconciliation copilot that pairs deterministic `Decimal` math with hybrid Section 17(5) RAG and Gemini-drafted vendor follow-ups.
 
 ## Architecture
 
-```text
-Extraction (data_gen.py)
-        │
-        ▼
-Decimal 3-Way Match (reconciler.py: PO ↔ GRN ↔ Invoice ↔ GSTR-2B)
-        │
-        ▼
-Hybrid RAG (rag.py: Qdrant :memory: + BM25 RRF over gst_section_17_5.json)
-        │
-        ▼
-Exception Agent (graph.py: LangGraph + Gemini API via GEMINI_API_KEY)
-        │
-        ▼
-FastAPI Audit-Trail JSON (main.py)
+```mermaid
+flowchart LR
+    A["Extraction<br/>(data_gen.py)"] --> B["Deterministic Decimal<br/>3-Way Match<br/>(reconciler.py)"]
+    B --> C["Hybrid RAG<br/>Qdrant (:memory:) + BM25<br/>(rag.py)"]
+    C --> D["Exception Agent<br/>LangGraph + Gemini API<br/>(graph.py)"]
+    D --> E["FastAPI Audit-Trail JSON<br/>(main.py)"]
 ```
 
-## Quickstart
+## Setup & Run Commands
 
 ```powershell
-# 1. Install dependencies
+# 1. Create virtual environment & install dependencies
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 
-# 2. Configure API key (optional; falls back deterministically if unset)
+# 2. Configure Gemini API key (optional; uses deterministic fallback if unset)
 Copy-Item .env.example .env
 $env:GEMINI_API_KEY="your-gemini-api-key"
 
-# 3. Generate synthetic PO / GRN / Invoice / GSTR-2B data (optional)
-python data_gen.py
+# 3. Run automated tests
+.\.venv\Scripts\python.exe -m pytest -v
 
-# 4. Run the API server
-uvicorn main:app --reload --port 8000
-
-# 5. Run reconciliation
-curl -X POST http://127.0.0.1:8000/reconcile -H "Content-Type: application/json" -d "{}"
-
-# 6. Run tests
-pytest -v
+# 4. Launch FastAPI server
+.\.venv\Scripts\uvicorn.exe main:app --reload --port 8000
 ```
 
-## Sample Output (Section 17(5) Blocked Credit Caught)
+Interactive Swagger UI is available at `http://127.0.0.1:8000/docs`.
+
+### Key Endpoints
+- `GET /health` — Service health, rule count, and Gemini key status.
+- `POST /generate-sample` — Generate synthetic PO, GRN, Invoice, and GSTR-2B JSON payloads.
+- `POST /reconcile` — Run the full LangGraph workflow and return audit-trail JSON.
+- `GET /rules/search?q=...&top_k=3` — Hybrid Qdrant + BM25 search over `gst_section_17_5.json`.
+
+## Sample Output (Caught Section 17(5) Mismatch)
 
 ```json
 {
@@ -65,3 +59,7 @@ pytest -v
   ]
 }
 ```
+
+## License
+
+MIT License — Copyright (c) 2026 Harshul Raina. See [LICENSE](LICENSE).
